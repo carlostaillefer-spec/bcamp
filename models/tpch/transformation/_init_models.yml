@@ -21,11 +21,7 @@ models:
       - name: lineitem_key
         data_tests: [unique, not_null]
 
-# ---------------------------------------------------------------------------
-# UNIT TESTS (dbt >= 1.8)
-# Prueban la LÓGICA del modelo con datos inventados, sin depender de los datos reales.
-# Se ejecutan con:  dbt test --select test_type:unit
-# ---------------------------------------------------------------------------
+
 unit_tests:
   - name: test_lineitem_amounts_and_margin
     description: >
